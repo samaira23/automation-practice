@@ -1,1 +1,1 @@
-This is just for practice. Explore!
+This is just for practice. Explore as wish!
